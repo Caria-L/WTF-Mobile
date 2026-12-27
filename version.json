@@ -1,0 +1,6 @@
+{
+  "versionName": "v1.7",
+  "versionCode": 11,
+  "releaseNotes": "- Cải tiến đồng hồ, notification, widget, chỉ báo IN/OUT và nhắc lấy dữ liệu.\n- Bổ sung tùy chỉnh giao diện, form góp ý và luồng gửi email.\n- Cải thiện kiểm tra cập nhật và cài APK với xác thực package, versionCode, chữ ký và tái sử dụng file tải hợp lệ.",
+  "releaseLink": "https://raw.githubusercontent.com/Caria-L/WTF-Mobile/main/WTFMobile.apk"
+}
